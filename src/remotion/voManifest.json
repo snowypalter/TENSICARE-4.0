@@ -1,0 +1,158 @@
+{
+  "TensiCareIntro": {
+    "fps": 30,
+    "durationInFrames": 1363,
+    "durationSec": 45.43,
+    "scenes": {
+      "opening": {
+        "from": 0,
+        "duration": 271,
+        "audioFile": "video/audio/intro-01-opening.mp3",
+        "audioStartOffset": 12,
+        "audioDurationFrames": 245,
+        "audioDurationSec": 8.136,
+        "subtitle": "Selamat datang di TensiCare. Portal edukasi hipertensi, panduan obat, dan pemantauan tensi yang ringkas dan nyaman."
+      },
+      "brand": {
+        "from": 271,
+        "duration": 334,
+        "audioFile": "video/audio/intro-02-brand.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 312,
+        "audioDurationSec": 10.368,
+        "subtitle": "Pahami, kendalikan, dan hidup lebih sehat. Tampilan baru yang bersih, mendukung mode terang, mode gelap, dan pilihan ukuran teks."
+      },
+      "website": {
+        "from": 605,
+        "duration": 271,
+        "audioFile": "video/audio/intro-03-mobile.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 249,
+        "audioDurationSec": 8.28,
+        "subtitle": "Kini tersedia Mode Ringkas Lansia serta tab Poster dan Artikel agar layar ponsel tidak perlu digulir terlalu jauh."
+      },
+      "features": {
+        "from": 876,
+        "duration": 305,
+        "audioFile": "video/audio/intro-04-features.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 283,
+        "audioDurationSec": 9.408,
+        "subtitle": "Semua kebutuhan pasien ada di satu tempat: Edukasi dan Kuis, Katalog Obat, Pantau dan Alarm, serta Tanya AI terpandu."
+      },
+      "closing": {
+        "from": 1181,
+        "duration": 182,
+        "audioFile": "video/audio/intro-05-closing.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 144,
+        "audioDurationSec": 4.8,
+        "subtitle": "TensiCare. Kenali tekanan darahmu, jaga kesehatanmu setiap hari."
+      }
+    }
+  },
+  "TensiCarePatientGuide": {
+    "fps": 30,
+    "durationInFrames": 1294,
+    "durationSec": 43.13,
+    "scenes": {
+      "opening": {
+        "from": 0,
+        "duration": 221,
+        "audioFile": "video/audio/patient-01-opening.mp3",
+        "audioStartOffset": 12,
+        "audioDurationFrames": 195,
+        "audioDurationSec": 6.48,
+        "subtitle": "Panduan harian TensiCare membantu pasien dan keluarga lebih disiplin memantau tensi dan minum obat."
+      },
+      "tabsChecklist": {
+        "from": 221,
+        "duration": 267,
+        "audioFile": "video/audio/patient-02-checklist.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 245,
+        "audioDurationSec": 8.16,
+        "subtitle": "Halaman Pantau kini terbagi tiga tab ringkas. Ceklis obat pagi, siang, dan malam lengkap dengan petunjuk makan."
+      },
+      "alarmCalendar": {
+        "from": 488,
+        "duration": 272,
+        "audioFile": "video/audio/patient-03-alarm.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 250,
+        "audioDurationSec": 8.304,
+        "subtitle": "Pilih sebelas nada alarm lembut, termasuk Alarm Ring Bell dan suara burung. Ekspor juga ke kalender ponsel agar tetap berbunyi."
+      },
+      "hbpmPosture": {
+        "from": 760,
+        "duration": 283,
+        "audioFile": "video/audio/patient-04-hbpm.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 261,
+        "audioDurationSec": 8.688,
+        "subtitle": "Ikuti empat langkah postur ukur tensi yang benar. Meteran empat zona otomatis membaca hasil dan menandai batas bahaya."
+      },
+      "closing": {
+        "from": 1043,
+        "duration": 251,
+        "audioFile": "video/audio/patient-05-closing.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 213,
+        "audioDurationSec": 7.08,
+        "subtitle": "Bagikan ringkasan ke keluarga lewat WhatsApp dengan satu ketuk. Tensi terjaga, obat teratur setiap hari."
+      }
+    }
+  },
+  "TensiCarePharmacySafety": {
+    "fps": 30,
+    "durationInFrames": 1264,
+    "durationSec": 42.13,
+    "scenes": {
+      "opening": {
+        "from": 0,
+        "duration": 224,
+        "audioFile": "video/audio/pharmacy-01-opening.mp3",
+        "audioStartOffset": 12,
+        "audioDurationFrames": 198,
+        "audioDurationSec": 6.6,
+        "subtitle": "Pahami keamanan obat antihipertensi dengan panduan farmasi klinis yang sederhana dan mudah dimengerti."
+      },
+      "catalogNineMeds": {
+        "from": 224,
+        "duration": 259,
+        "audioFile": "video/audio/pharmacy-02-catalog.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 237,
+        "audioDurationSec": 7.872,
+        "subtitle": "Jelajahi sembilan monografi obat dalam tiga tab ringkas, lengkap dengan detail empat tab dan simulasi tiga dimensi."
+      },
+      "interactionMissedDose": {
+        "from": 483,
+        "duration": 295,
+        "audioFile": "video/audio/pharmacy-03-safety.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 273,
+        "audioDurationSec": 9.072,
+        "subtitle": "Cek cepat interaksi obat dan jamu sebelum dikonsumsi. Bila lupa minum, cukup satu tablet, jangan digandakan dua tablet sekaligus."
+      },
+      "tanyaAiSafety": {
+        "from": 778,
+        "duration": 262,
+        "audioFile": "video/audio/pharmacy-04-ai.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 240,
+        "audioDurationSec": 7.968,
+        "subtitle": "Tanya AI menjawab berdasarkan pedoman resmi dengan privasi terlindung, serta peringatan darurat 119 untuk kondisi kritis."
+      },
+      "closing": {
+        "from": 1040,
+        "duration": 224,
+        "audioFile": "video/audio/pharmacy-05-closing.mp3",
+        "audioStartOffset": 8,
+        "audioDurationFrames": 186,
+        "audioDurationSec": 6.192,
+        "subtitle": "Bijak minum obat, selalu konsultasikan dengan dokter atau apoteker sebelum mengubah terapi."
+      }
+    }
+  }
+}

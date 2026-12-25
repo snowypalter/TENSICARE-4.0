@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unduh Dokumen Revisi BAB 2, BAB 3 &amp; Lampiran — TensiCare</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --ink: #1a2433;
+      --muted: #526071;
+      --border: #d8e0ea;
+      --primary: #203253;
+      --primary-hover: #17253e;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --warn-bg: #fff8e6;
+      --warn-border: #f0cf7b;
+      --warn-ink: #6a4d00;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 16px 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(26, 36, 51, 0.05);
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      color: var(--primary);
+    }
+    .subtitle {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .note {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-ink);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin-bottom: 18px;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: background 0.15s, border-color 0.15s, transform 0.05s;
+    }
+    .btn:hover { border-color: #9cb0c9; background: #f8fafc; }
+    .btn:active { transform: translateY(1px); }
+    .btn small {
+      font-weight: 400;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+    .btn-primary small { color: #d6e0f0; }
+    .btn-accent {
+      background: var(--accent-soft);
+      border-color: #a7d7cf;
+      color: #0b524d;
+    }
+    .btn-accent:hover { background: #d8eee9; }
+    #status {
+      font-size: 13px;
+      color: var(--muted);
+      min-height: 20px;
+      margin-top: 4px;
+    }
+    #status.ok { color: #0f766e; font-weight: 600; }
+    #status.err { color: #b91c1c; font-weight: 600; }
+    .preview-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .preview-head h2 {
+      margin: 0;
+      font-size: 16px;
+      color: var(--primary);
+    }
+    .mini-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .mini-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--primary);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .mini-btn:hover { background: #f1f5f9; }
+    iframe {
+      width: 100%;
+      height: 760px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fff;
+    }
+    .tips {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Revisi BAB 2, BAB 3, dan Lampiran — TensiCare</h1>
+      <p class="subtitle">38 halaman A4 · Dilengkapi 3 diagram vektor &amp; 7 tangkapan layar asli website TensiCare. Tidak ada kode atau data website yang diubah.</p>
+
+      <div class="note">
+        <strong>Catatan:</strong> Karena studi pendahuluan (stupen) belum dilakukan, bagian <strong>Puskesmas X</strong>, tanggal pelaksanaan, nama pembimbing/mitra/KEPK, serta data awal studi pendahuluan sengaja <strong>dibiarkan sebagai placeholder (kosong / tanda <code>[...]</code>)</strong> tanpa data buatan.
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn btn-primary" id="btnPdf">
+          Unduh File PDF (.pdf)
+          <small>2,6 MB · 38 halaman siap cetak A4</small>
+        </button>
+
+        <button type="button" class="btn btn-accent" id="btnPrint">
+          Cetak / Simpan sebagai PDF
+          <small>Bila tombol unduh PDF terblokir browser</small>
+        </button>
+
+        <button type="button" class="btn" id="btnHtml">
+          Unduh Versi HTML Lengkap (.html)
+          <small>2,8 MB · bisa dibuka offline / di Microsoft Word</small>
+        </button>
+
+        <button type="button" class="btn" id="btnMd">
+          Unduh Versi Teks (.md)
+          <small>92 KB · mudah disalin ke Microsoft Word</small>
+        </button>
+      </div>
+
+      <div id="status" role="status" aria-live="polite">Pilih salah satu tombol di atas untuk mengunduh dokumen.</div>
+
+      <ul class="tips">
+        <li>Alternatif tautan langsung (buka di tab yang sama): <a href="./Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.pdf" download="Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.pdf">Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.pdf</a></li>
+        <li>Jika tombol <em>Unduh File PDF</em> belum jalan karena pembatasan preview iframe, klik <strong>Cetak / Simpan sebagai PDF</strong> lalu pilih tujuan <strong>Save as PDF</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="preview-head">
+        <h2>Pratinjau Lengkap Dokumen</h2>
+        <div class="mini-actions">
+          <a class="mini-btn" href="./Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.html" target="_blank" rel="noopener">Buka HTML di Tab Baru</a>
+          <a class="mini-btn" href="./Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.pdf" target="_blank" rel="noopener">Buka PDF di Tab Baru</a>
+        </div>
+      </div>
+      <iframe id="docFrame" title="Pratinjau Revisi BAB 2, BAB 3, dan Lampiran TensiCare" src="./Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.html"></iframe>
+    </div>
+  </div>
+
+  <script>
+    const statusEl = document.getElementById('status');
+    const docFrame = document.getElementById('docFrame');
+
+    function setStatus(msg, cls) {
+      statusEl.textContent = msg;
+      statusEl.className = cls || '';
+    }
+
+    async function downloadViaBlob(url, filename, button) {
+      const prevDisabled = button.disabled;
+      button.disabled = true;
+      setStatus('Menyiapkan unduhan ' + filename + '...', '');
+      try {
+        const res = await fetch(url, { credentials: 'same-origin', cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const contentType = res.headers.get('content-type') || '';
+        if (filename.endsWith('.pdf') && contentType.includes('text/html')) {
+          throw new Error('Respons berupa halaman HTML, bukan PDF.');
+        }
+        const blob = await res.blob();
+        const blobUrl = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = blobUrl;
+        a.download = filename;
+        a.rel = 'noopener';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 60000);
+        setStatus('Berhasil dimulai: ' + filename + ' (' + (blob.size / 1024 / 1024).toFixed(2) + ' MB). Cek folder Download browser Anda.', 'ok');
+      } catch (err) {
+        setStatus('Gagal mengunduh otomatis (' + err.message + '). Silakan klik "Cetak / Simpan sebagai PDF" atau buka tautan langsung.', 'err');
+      } finally {
+        button.disabled = prevDisabled;
+      }
+    }
+
+    document.getElementById('btnPdf').addEventListener('click', (e) => {
+      downloadViaBlob('./Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.pdf', 'Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.pdf', e.currentTarget);
+    });
+
+    document.getElementById('btnHtml').addEventListener('click', (e) => {
+      downloadViaBlob('./Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.html', 'Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.html', e.currentTarget);
+    });
+
+    document.getElementById('btnMd').addEventListener('click', (e) => {
+      downloadViaBlob('./revisi_bab2_bab3_dan_lampiran_tensicare.md', 'revisi_bab2_bab3_dan_lampiran_tensicare.md', e.currentTarget);
+    });
+
+    document.getElementById('btnPrint').addEventListener('click', () => {
+      try {
+        docFrame.contentWindow.focus();
+        docFrame.contentWindow.print();
+        setStatus('Dialog cetak dibuka — pilih "Save as PDF" untuk menyimpan file PDF.', 'ok');
+      } catch (err) {
+        window.open('./Revisi_BAB2_BAB3_Lampiran_TensiCare_2026.html', '_blank', 'noopener');
+        setStatus('Membuka dokumen di tab baru. Tekan Ctrl+P (atau Cmd+P) lalu pilih "Save as PDF".', '');
+      }
+    });
+  </script>
+</body>
+</html>

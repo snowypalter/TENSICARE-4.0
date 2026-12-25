@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 300" fill="none">
+  <rect x="6" y="4" width="298" height="292" rx="68" fill="#203253"/>
+  <rect x="16" y="14" width="278" height="272" rx="58" stroke="#8DA5D1" stroke-opacity="0.24" stroke-width="2.5"/>
+  <!-- Outer orbital arcs with dots -->
+  <path d="M 106 32 C 155 12, 224 23, 266 78" stroke="#A6BCE0" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="266" cy="78" r="5.5" fill="#A6BCE0"/>
+  <path d="M 80 246 C 130 284, 196 282, 240 242" stroke="#A6BCE0" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="80" cy="246" r="5.5" fill="#A6BCE0"/>
+  <!-- Top center figure -->
+  <circle cx="155" cy="56" r="15.5" fill="#F5F6F3"/>
+  <path d="M 96 109 C 122 72, 188 72, 214 109 C 211 111, 209 113, 208 113 C 189 104, 167 110, 155 133 C 143 108, 118 104, 96 109 Z" fill="#F5F6F3"/>
+  <!-- Left figure -->
+  <circle cx="64" cy="92" r="13.5" fill="#A6BCE0"/>
+  <path d="M 114 130 C 87 117, 65 127, 58 152 C 52 173, 60 197, 73 219 C 50 202, 35 177, 37 149 C 39 118, 69 103, 93 114 C 102 118, 109 124, 114 130 Z" fill="#A6BCE0"/>
+  <path d="M 83 128 C 72 148, 72 172, 87 195 C 102 216, 126 230, 148 246 C 125 236, 101 226, 84 209 C 65 190, 60 161, 73 134 C 76 130, 80 128, 83 128 Z" fill="#A6BCE0"/>
+  <!-- Right figure -->
+  <circle cx="246" cy="94" r="13.5" fill="#A6BCE0"/>
+  <path d="M 196 131 C 223 118, 245 128, 252 153 C 258 174, 250 198, 237 220 C 260 203, 275 178, 273 150 C 271 119, 241 104, 217 115 C 208 119, 201 125, 196 131 Z" fill="#A6BCE0"/>
+  <path d="M 227 128 C 238 148, 238 172, 223 195 C 208 216, 184 230, 162 246 C 185 236, 209 226, 226 209 C 245 190, 250 161, 237 134 C 234 130, 230 128, 227 128 Z" fill="#F5F6F3"/>
+  <!-- Center ECG pulse wave -->
+  <path d="M 103 176 L 131 176 L 135 180 L 140 169 L 145 179 L 154 146 L 161 204 L 166 172 L 171 176 L 207 176" stroke="#DCE6F7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

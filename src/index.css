@@ -1,0 +1,250 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* TensiCare Slate-Navy Identity System (LIGHT MODE) */
+  --tc-blueberry-skin: #2F3A55;
+  --tc-berry-bloom: #5C6B8A;
+  --tc-accent-blue: #3B4C6D;
+  --tc-stem-grey: #6E6F73;
+  --tc-yogurt-tint: #E7E2DE;
+  --tc-plate-white: #F5F6F3;
+
+  /* Semantic Opacity & Surface Derivatives */
+  --tc-surface-card: #FFFFFF;
+  --tc-surface-soft: #E7E2DE;
+  --tc-border-hairline: rgba(47, 58, 85, 0.12);
+  --tc-border-subtle: rgba(110, 111, 115, 0.20);
+  --tc-shadow-soft: 0 10px 30px -12px rgba(47, 58, 85, 0.12);
+  --tc-shadow-card: 0 2px 12px -4px rgba(47, 58, 85, 0.08);
+}
+
+.dark {
+  --tc-blueberry-skin: #EBF0F7;
+  --tc-berry-bloom: #8DA5D1;
+  --tc-accent-blue: #6F88B8;
+  --tc-stem-grey: #A6B2C6;
+  --tc-yogurt-tint: #1E293D;
+  --tc-plate-white: #0E1420;
+  --tc-surface-card: #161E2E;
+  --tc-surface-soft: #1E293D;
+  --tc-border-hairline: rgba(220, 230, 247, 0.12);
+  --tc-border-subtle: rgba(141, 165, 209, 0.22);
+  --tc-shadow-soft: 0 12px 32px -12px rgba(0, 0, 0, 0.55);
+  --tc-shadow-card: 0 4px 18px -6px rgba(0, 0, 0, 0.45);
+}
+
+@theme {
+  --color-blueberry: #2F3A55;
+  --color-berry: #5C6B8A;
+  --color-stem: #6E6F73;
+  --color-yogurt: #E7E2DE;
+  --color-plate: #F5F6F3;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    background-color: var(--tc-plate-white);
+    color: var(--tc-blueberry-skin);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    font-size: 16px;
+    overflow-x: clip;
+  }
+
+  html.tc-text-large {
+    font-size: 17.25px;
+  }
+
+  html.tc-text-xlarge {
+    font-size: 18.75px;
+  }
+
+  @media (min-width: 640px) {
+    html.tc-text-large {
+      font-size: 18px;
+    }
+
+    html.tc-text-xlarge {
+      font-size: 20.5px;
+    }
+  }
+
+  html.tc-elderly-mode:not(.tc-text-large):not(.tc-text-xlarge) {
+    font-size: 17px;
+  }
+
+  html.tc-elderly-mode body {
+    letter-spacing: 0.01em;
+    line-height: 1.65;
+  }
+
+  html.tc-elderly-mode button,
+  html.tc-elderly-mode a,
+  html.tc-elderly-mode input,
+  html.tc-elderly-mode select,
+  html.tc-elderly-mode textarea {
+    min-height: 46px;
+  }
+
+  body {
+    background-color: var(--tc-plate-white);
+    color: var(--tc-blueberry-skin);
+    overflow-x: clip;
+    min-height: 100vh;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid var(--tc-berry-bloom);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tc-slim-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(92, 107, 138, 0.35) transparent;
+}
+
+.tc-slim-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.tc-slim-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tc-slim-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(92, 107, 138, 0.32);
+  border-radius: 9999px;
+}
+
+.tc-slim-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(47, 58, 85, 0.55);
+}
+
+.tc-slim-scroll::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.dark .tc-slim-scroll {
+  scrollbar-color: rgba(141, 165, 209, 0.3) transparent;
+}
+
+.dark .tc-slim-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(141, 165, 209, 0.28);
+}
+
+.tc-no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.tc-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes tcStreamFlow {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -320;
+  }
+}
+
+@keyframes tcStreamSlow {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: 420;
+  }
+}
+
+@keyframes tcFloatSoft {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.tc-stream-line {
+  animation: tcStreamFlow 14s linear infinite;
+}
+
+.tc-stream-line-reverse {
+  animation: tcStreamSlow 20s linear infinite;
+}
+
+.tc-float-soft {
+  animation: tcFloatSoft 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+
+  header,
+  footer,
+  nav,
+  .tc-no-print {
+    display: none !important;
+  }
+
+  .tc-print-modal-backdrop {
+    position: static !important;
+    background: transparent !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  .tc-print-sheet {
+    position: static !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+    padding: 0 !important;
+  }
+}
+

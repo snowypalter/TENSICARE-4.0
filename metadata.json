@@ -1,0 +1,8 @@
+{
+  "name": "Tensi Care 3.0",
+  "description": "A healthcare platform providing patient management, education, and medication tracking with a consistent, accessible visual identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
